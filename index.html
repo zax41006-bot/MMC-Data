@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>內部氣象監測</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    html, body, #map {
+      height: 100%; margin: 0; background: #e5e7eb;
+      font-family: "Microsoft YaHei", "PingFang TC", sans-serif;
+    }
+    .leaflet-top.leaflet-left { top: 56px; left: 10px; }
+    .val-label {
+      font-weight: 800; font-size: var(--val-fs, 11px); line-height: 1;
+      white-space: nowrap; transform: translate(-50%, -50%);
+      text-shadow: -1.2px -1.2px 0 #1f2937, 1.2px -1.2px 0 #1f2937, -1.2px 1.2px 0 #1f2937, 1.2px 1.2px 0 #1f2937;
+      pointer-events: auto; cursor: pointer;
+    }
+    .val-label.mo-hq {
+      text-shadow: -1.4px -1.4px 0 #0f172a, 1.4px -1.4px 0 #0f172a, -1.4px 1.4px 0 #0f172a, 1.4px 1.4px 0 #0f172a, 0 0 4px #fff;
+    }
+    .toolbar {
+      position: fixed; left: 12px; top: 12px; z-index: 1000;
+      display: flex; gap: 6px; align-items: center;
+      background: rgba(255,255,255,0.95); border: 1px solid #cbd5e1;
+      border-radius: 7px; padding: 5px 8px; font-size: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .toolbar button, .toolbar select {
+      border: 1px solid #94a3b8; background: #fff; border-radius: 5px;
+      padding: 3px 8px; cursor: pointer; font-weight: 600; font-size: 12px;
+    }
+    .toolbar button:hover { background: #e2e8f0; }
+    .panel {
+      position: fixed; left: 12px; bottom: 12px; z-index: 1000;
+      background: rgba(255,255,255,0.95); border: 1px solid #cbd5e1;
+      border-radius: 8px; padding: 9px 13px; font-size: 13px; color: #1f2937;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    }
+    .panel .ext { margin-top: 3px; font-weight: 700; }
+    .panel .src-status { margin-top: 2px; font-size: 11px; color: #475569; }
+    .legend {
+      position: fixed; right: 12px; top: 12px; z-index: 1000;
+      background: rgba(255,255,255,0.95); border: 1px solid #cbd5e1;
+      border-radius: 8px; padding: 9px 11px; font-size: 12px; color: #1f2937;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    }
+    .legend-row { display: flex; align-items: center; gap: 6px; margin: 2px 0; }
+    .swatch { width: 13px; height: 13px; border: 1px solid #475569; border-radius: 2px; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+
+  <div class="toolbar">
+    <button id="btnRefresh">立即更新</button>
+    <select id="selMode">
+      <option value="temp">氣溫</option>
+      <option value="wind">風速</option>
+    </select>
+    <select id="selSource">
+      <option value="ALL">全部來源</option>
+      <option value="澳門">澳門</option>
+      <option value="橫琴">橫琴</option>
+      <option value="珠海">珠海</option>
+      <option value="香港">香港</option>
+    </select>
+  </div>
+
+  <div class="legend" id="legend"></div>
+
+  <div class="panel">
+    <div id="meta">載入中...</div>
+    <div class="ext" id="extremes"></div>
+    <div class="src-status" id="srcStatus"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const TEMP_LEGEND = [
+      ["極端酷熱", "#FF8A80"], ["酷熱", "#FFB4A2"], ["炎熱", "#FFCC80"],
+      ["溫暖", "#FFE082"], ["和暖", "#FFF59D"], ["清涼", "#C5E1A5"],
+      ["寒冷", "#A7FFEB"], ["嚴寒", "#90CAF9"], ["極端嚴寒", "#CE93D8"],
+    ];
+    const WIND_LEGEND = [
+      ["12級 (118+ km/h)", "#EF5350"],
+      ["8-11級 (63-117 km/h)", "#FFA726"],
+      ["6-7級 (41-62 km/h)", "#FFEE58"],
+      ["4-5級 (20-40 km/h)", "#66BB6A"],
+      ["0-3級 (<20 km/h)", "#42A5F5"],
+    ];
+
+    const DIR_TO_DEG = {
+      N: 0, NNE: 22.5, NE: 45, ENE: 67.5, E: 90, ESE: 112.5, SE: 135, SSE: 157.5,
+      S: 180, SSW: 202.5, SW: 225, WSW: 247.5, W: 270, WNW: 292.5, NW: 315, NNW: 337.5,
+      北: 0, 東北偏北: 22.5, 東北: 45, 東北偏東: 67.5, 東: 90, 東南偏東: 112.5, 東南: 135, 東南偏南: 157.5,
+      南: 180, 西南偏南: 202.5, 西南: 225, 西南偏西: 247.5, 西: 270, 西北偏西: 292.5, 西北: 315, 西北偏北: 337.5,
+      东北偏北: 22.5, 东北: 45, 东北偏东: 67.5, 东南偏东: 112.5, 东南: 135, 东南偏南: 157.5,
+      西南偏南: 202.5, 西南: 225, 西南偏西: 247.5, 西北偏西: 292.5, 西北: 315, 西北偏北: 337.5,
+    };
+
+    const BRIDGE_NAME_KEYWORDS = [
+      "友誼大橋", "澳門大橋", "嘉樂庇總督大橋", "西灣大橋", "蓮花大橋",
+      "友谊大桥", "澳门大桥", "嘉乐庇总督大桥", "西湾大桥", "莲花大桥"
+    ];
+    const isBridgeStation = (s) =>
+      s.is_bridge === true ||
+      s.type === "bridge" ||
+      BRIDGE_NAME_KEYWORDS.some(k => String(s.name || "").includes(k));
+
+    const toNum = (v) => {
+      if (v === null || v === undefined || v === "") return null;
+      const n = Number(String(v).replace(/[^\d.-]/g, ""));
+      if (!Number.isFinite(n) || n >= 9990) return null;
+      return n;
+    };
+
+    const normalizeSource = (raw) => {
+      const t = String(raw || "").trim();
+      if (t === "澳門" || t === "澳门" || t === "SMG" || t === "MO") return "澳門";
+      if (t === "橫琴" || t === "横琴" || t === "HQ") return "橫琴";
+      if (t === "珠海" || t === "ZH") return "珠海";
+      if (t === "香港" || t === "HK" || t === "HKO") return "香港";
+      return t;
+    };
+
+    const getTempColor = (t) =>
+      t >= 36 ? "#FF8A80" : t >= 32.5 ? "#FFB4A2" : t >= 28 ? "#FFCC80" :
+      t >= 23 ? "#FFE082" : t >= 18 ? "#FFF59D" : t >= 12.5 ? "#C5E1A5" :
+      t >= 7.5 ? "#A7FFEB" : t >= 5 ? "#90CAF9" : "#CE93D8";
+
+    const getWindColor = (kmh) =>
+      kmh >= 118 ? "#EF5350" : kmh >= 63 ? "#FFA726" :
+      kmh >= 41 ? "#FFEE58" : kmh >= 20 ? "#66BB6A" : "#42A5F5";
+
+    function resolveWindDeg(s) {
+      const rawDeg = toNum(
+        s.wind_deg ?? s.wd10min ?? s.windDirectionDeg ?? s.deg ?? s.wind_angle ?? s.wd_deg ?? s.windDeg
+      );
+      if (rawDeg !== null) return ((rawDeg % 360) + 360) % 360;
+      const dir = s.wind_dir ?? s.windDirection ?? s.dir ?? s.wind_dir_text ?? s.wd;
+      if (dir == null) return null;
+      const txt = String(dir).trim();
+      const num = toNum(txt);
+      if (num !== null && /\d/.test(txt)) return ((num % 360) + 360) % 360;
+      const up = txt.toUpperCase();
+      return DIR_TO_DEG[up] ?? DIR_TO_DEG[txt] ?? null;
+    }
+
+    function extractLatLon(s) {
+      let lat = toNum(s.lat ?? s.latitude ?? s.y);
+      let lon = toNum(s.lon ?? s.longitude ?? s.lng ?? s.x);
+      if ((lat === null || lon === null) && Array.isArray(s.coords) && s.coords.length >= 2) {
+        const a = toNum(s.coords[0]);
+        const b = toNum(s.coords[1]);
+        if (a !== null && b !== null) {
+          if (a > 100 && b < 40) { lon = a; lat = b; }
+          else { lat = a; lon = b; }
+        }
+      }
+      if (lat !== null && lon !== null && lat > 100 && lon < 40) {
+        const tmp = lat; lat = lon; lon = tmp;
+      }
+      return { lat, lon };
+    }
+
+    const map = L.map("map", {
+      zoomControl: true,
+      minZoom: 6,
+      maxZoom: 20,
+      preferCanvas: true
+    }).setView([22.17, 113.57], 11);
+
+    map.createPane("esriBase");
+    map.getPane("esriBase").style.zIndex = 200;
+
+    L.tileLayer(
+      "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+      {
+        pane: "esriBase",
+        attribution: "Esri Light Gray",
+        maxNativeZoom: 16,
+        maxZoom: 20,
+        keepBuffer: 6,
+        updateWhenIdle: false
+      }
+    ).addTo(map);
+
+    const layerGroup = L.layerGroup().addTo(map);
+    let lastStations = [], lastTime = "";
+    let sourceCounts = { 澳門: 0, 橫琴: 0, 珠海: 0, 香港: 0 };
+    let sourceErrors = [];
+
+    function buildBarbSvg(deg, kt, color) {
+      // 氣象風向 deg 為風吹來的方向：桿身從中心 (x0, y0) 指向風來的方向 (x1, y1)
+      const rad = deg * Math.PI / 180;
+      const len = 18;
+      const x0 = 24, y0 = 24;
+      const x1 = x0 + Math.sin(rad) * len;
+      const y1 = y0 - Math.cos(rad) * len;
+      // 沿桿身前進方向 (sin(rad), -cos(rad)) 的右側法向量為 (cos(rad), sin(rad))，使旗子與羽標朝右
+      const nx = Math.cos(rad), ny = Math.sin(rad);
+
+      let shapes = `<circle cx="${x0}" cy="${y0}" r="2.2" fill="${color}" stroke="#1f2937" stroke-width="0.8"/>`;
+      shapes += `<line x1="${x0}" y1="${y0}" x2="${x1.toFixed(1)}" y2="${y1.toFixed(1)}" stroke="${color}" stroke-width="1.8" stroke-linecap="round"/>`;
+      let rem = Math.max(0, kt);
+      let t = 1.0;
+      const step = 0.22;
+
+      while (rem >= 47.5 && t >= 0.25) {
+        const bx = x0 + Math.sin(rad) * len * t;
+        const by = y0 - Math.cos(rad) * len * t;
+        const bx2 = x0 + Math.sin(rad) * len * Math.max(0, t - step);
+        const by2 = y0 - Math.cos(rad) * len * Math.max(0, t - step);
+        const tx = bx + nx * 7.5, ty = by + ny * 7.5;
+        shapes += `<polygon points="${bx.toFixed(1)},${by.toFixed(1)} ${tx.toFixed(1)},${ty.toFixed(1)} ${bx2.toFixed(1)},${by2.toFixed(1)}" fill="${color}"/>`;
+        rem -= 50; t -= step;
+      }
+      while (rem >= 7.5 && t >= 0.2) {
+        const bx = x0 + Math.sin(rad) * len * t;
+        const by = y0 - Math.cos(rad) * len * t;
+        const tx = bx + nx * 7.5, ty = by + ny * 7.5;
+        shapes += `<line x1="${bx.toFixed(1)}" y1="${by.toFixed(1)}" x2="${tx.toFixed(1)}" y2="${ty.toFixed(1)}" stroke="${color}" stroke-width="1.7" stroke-linecap="round"/>`;
+        rem -= 10; t -= step;
+      }
+      if (rem >= 2.5) {
+        const bx = x0 + Math.sin(rad) * len * Math.max(0.25, t);
+        const by = y0 - Math.cos(rad) * len * Math.max(0.25, t);
+        const tx = bx + nx * 4.2, ty = by + ny * 4.2;
+        shapes += `<line x1="${bx.toFixed(1)}" y1="${by.toFixed(1)}" x2="${tx.toFixed(1)}" y2="${ty.toFixed(1)}" stroke="${color}" stroke-width="1.7" stroke-linecap="round"/>`;
+      }
+      return `<svg width="48" height="48" viewBox="0 0 48 48" style="overflow:visible;filter:drop-shadow(0 0 1px #1f2937)">${shapes}</svg>`;
+    }
+
+    function renderLegend(mode) {
+      const items = mode === "wind" ? WIND_LEGEND : TEMP_LEGEND;
+      const title = mode === "wind" ? "風速圖例 (km/h)" : "氣溫圖例 (°C)";
+      document.getElementById("legend").innerHTML =
+        `<div style='font-weight:700;margin-bottom:3px;'>${title}</div>` +
+        items.map(([l, c]) => `<div class="legend-row"><span class="swatch" style="background:${c}"></span>${l}</div>`).join("");
+    }
+
+    function flattenStations(payload) {
+      if (Array.isArray(payload.stations)) return payload.stations;
+      const out = [];
+      const groups = payload.stations || payload.data || payload?.result?.data || payload;
+      if (Array.isArray(groups)) return groups;
+      if (groups && typeof groups === "object") {
+        for (const [k, v] of Object.entries(groups)) {
+          if (!Array.isArray(v)) continue;
+          const src = normalizeSource(k);
+          for (const item of v) out.push({ source: src, ...item });
+        }
+      }
+      return out;
+    }
+
+    async function fetchAll() {
+      try {
+        const res = await fetch("/api/temps", { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        lastStations = flattenStations(data);
+        lastTime = data.update_time || "";
+        sourceCounts = data.counts || { 澳門: 0, 橫琴: 0, 珠海: 0, 香港: 0 };
+        sourceErrors = data.errors || [];
+      } catch (e) {
+        sourceErrors = [`Relay:${e.message || "連線失敗"}`];
+      }
+      render();
+    }
+
+    function render() {
+      layerGroup.clearLayers();
+
+      const mode = document.getElementById("selMode").value;
+      const srcFilter = document.getElementById("selSource").value;
+      renderLegend(mode);
+
+      const normalized = lastStations
+        .map(s => {
+          const { lat, lon } = extractLatLon(s);
+          let windSpeed = toNum(s.wind_speed ?? s.windSpeed ?? s.wind_kmh ?? s.wind ?? s.ws ?? s.avg_wind);
+          const windMs = toNum(s.ws10min ?? s.wind_ms ?? s.windSpeedMs ?? s.ws_ms);
+          if (windSpeed === null && windMs !== null) windSpeed = Math.round(windMs * 3.6 * 10) / 10;
+
+          return {
+            ...s,
+            source: normalizeSource(s.source ?? s.region ?? s.area),
+            lat,
+            lon,
+            temp: toNum(s.temp ?? s.temperature ?? s.temp_c ?? s.t),
+            wind_speed: windSpeed,
+          };
+        })
+        .filter(s => s.lat !== null && s.lon !== null);
+
+      const filtered = srcFilter === "ALL" ? normalized : normalized.filter(s => s.source === srcFilter);
+      const z = map.getZoom();
+      const fs = z >= 13 ? 13 : z >= 12 ? 11.5 : z >= 11 ? 10.5 : 9.5;
+
+      const drawList = [
+        ...filtered.filter(s => s.source === "香港"),
+        ...filtered.filter(s => s.source === "珠海"),
+        ...filtered.filter(s => s.source === "橫琴"),
+        ...filtered.filter(s => s.source === "澳門"),
+      ];
+
+      const values = [];
+      let renderedCount = 0;
+
+      for (const s of drawList) {
+        const bridge = isBridgeStation(s);
+        const isMoHq = s.source === "澳門" || s.source === "橫琴";
+        const dirDisplay = s.wind_dir ?? s.wind_deg ?? s.wd10min ?? "-";
+        const popupHtml =
+          `<b>[${s.source}] ${s.name ?? "-"}</b><br/>` +
+          (bridge ? "" : `氣溫：${s.temp ?? "-"}°C<br/>`) +
+          `平均風：${s.wind_speed ?? "-"} km/h（${dirDisplay}）`;
+
+        if (mode === "wind") {
+          if (s.wind_speed !== null) {
+            const col = getWindColor(s.wind_speed);
+            const deg = resolveWindDeg(s);
+            if (deg !== null) {
+              const kt = toNum(s.wind_kt) ?? (s.wind_speed / 1.852);
+              const barbIcon = L.divIcon({
+                className: "",
+                html: buildBarbSvg(deg, kt, col),
+                iconSize: [48, 48],
+                iconAnchor: [24, 24]
+              });
+              L.marker([s.lat, s.lon], { icon: barbIcon, zIndexOffset: isMoHq ? 450 : 50 })
+                .bindPopup(popupHtml)
+                .addTo(layerGroup);
+            } else {
+              L.circleMarker([s.lat, s.lon], {
+                radius: 4.5, color: "#1f2937", weight: 1, fillColor: col, fillOpacity: 0.9
+              }).bindPopup(popupHtml).addTo(layerGroup);
+            }
+            values.push(s.wind_speed);
+            renderedCount++;
+          }
+        } else {
+          if (bridge || s.temp === null) continue;
+          values.push(s.temp);
+          renderedCount++;
+          const icon = L.divIcon({
+            className: "",
+            html: `<div class="val-label ${isMoHq ? "mo-hq" : ""}" style="--val-fs:${fs}px;color:${getTempColor(s.temp)}">${s.temp}</div>`,
+            iconSize: [0, 0]
+          });
+          L.marker([s.lat, s.lon], { icon, zIndexOffset: isMoHq ? 400 : 0 }).bindPopup(popupHtml).addTo(layerGroup);
+        }
+      }
+
+      document.getElementById("meta").textContent = `更新時間：${lastTime}（顯示 ${renderedCount} / ${filtered.length} 站）`;
+      if (values.length) {
+        const unit = mode === "wind" ? " km/h" : "°C";
+        document.getElementById("extremes").textContent = `Max: ${Math.max(...values)}${unit}, Min: ${Math.min(...values)}${unit}`;
+      } else {
+        document.getElementById("extremes").textContent = "無有效資料";
+      }
+
+      const statusText =
+        `澳門 ${sourceCounts["澳門"] ?? 0}｜橫琴 ${sourceCounts["橫琴"] ?? 0}｜` +
+        `珠海 ${sourceCounts["珠海"] ?? 0}｜香港 ${sourceCounts["香港"] ?? 0}`;
+      document.getElementById("srcStatus").textContent =
+        sourceErrors.length ? `${statusText}` : statusText;
+    }
+
+    document.getElementById("btnRefresh").addEventListener("click", fetchAll);
+    document.getElementById("selMode").addEventListener("change", render);
+    document.getElementById("selSource").addEventListener("change", render);
+    map.on("moveend zoomend resize", render);
+
+    fetchAll();
+    setInterval(fetchAll, 5 * 60 * 1000);
+  </script>
+</body>
+</html>
