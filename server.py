@@ -4,7 +4,6 @@ import math
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from io import StringIO
 from zoneinfo import ZoneInfo
 
@@ -18,9 +17,6 @@ HKO_TEMP_CSV_URL = "https://data.weather.gov.hk/weatherAPI/hko_data/regional-wea
 HKO_WIND_CSV_URL = "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv"
 HKO_WIND_UNIT_IS_MS = False
 
-# ==========================================================
-# 香港 1 分鐘氣溫站座標（與 HKO 氣溫 CSV 行序對應）
-# ==========================================================
 HK_TEMP_LAT = [
     22.309, 22.201, 22.263, 22.2705, 22.302, 22.278, 22.3047, 22.3703,
     22.3119, 22.335, 22.3186, 22.4689, 22.2586, 22.4028, 22.2911, 22.3756,
@@ -37,9 +33,6 @@ HK_TEMP_LON = [
     114.0089, 114.1736, 114.2053, 114.0183,
 ]
 
-# ==========================================================
-# 香港 10 分鐘風速站座標
-# ==========================================================
 HK_WIND_STATION_COORDS = {
     "Central Pier": (22.2889, 114.1558),
     "Chek Lap Kok": (22.309, 113.922),
@@ -497,20 +490,8 @@ def collect_temps():
     }
 
 
-class Handler(SimpleHTTPRequestHandler):
-    def do_GET(self):
-        if self.path.startswith("/api/temps"):
-            payload = json.dumps(collect_temps(), ensure_ascii=False).encode("utf-8")
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
-            self.send_header("Cache-Control", "no-store")
-            self.send_header("Content-Length", str(len(payload)))
-            self.end_headers()
-            self.wfile.write(payload)
-            return
-        super().do_GET()
-
-
 if __name__ == "__main__":
-    print("Serving at http://127.0.0.1:8000")
-    ThreadingHTTPServer(("127.0.0.1", 8000), Handler).serve_forever()
+    payload = collect_temps()
+    with open("weather_data.json", "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    print(f"Wrote weather_data.json ({len(payload.get('stations', []))} stations)")
