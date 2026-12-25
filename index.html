@@ -193,13 +193,11 @@
     let sourceErrors = [];
 
     function buildBarbSvg(deg, kt, color) {
-      // 氣象風向 deg 為風吹來的方向：桿身從中心 (x0, y0) 指向風來的方向 (x1, y1)
       const rad = deg * Math.PI / 180;
       const len = 18;
       const x0 = 24, y0 = 24;
       const x1 = x0 + Math.sin(rad) * len;
       const y1 = y0 - Math.cos(rad) * len;
-      // 沿桿身前進方向 (sin(rad), -cos(rad)) 的右側法向量為 (cos(rad), sin(rad))，使旗子與羽標朝右
       const nx = Math.cos(rad), ny = Math.sin(rad);
 
       let shapes = `<circle cx="${x0}" cy="${y0}" r="2.2" fill="${color}" stroke="#1f2937" stroke-width="0.8"/>`;
@@ -258,7 +256,7 @@
 
     async function fetchAll() {
       try {
-        const res = await fetch("/api/temps", { cache: "no-store" });
+        const res = await fetch(`./weather_data.json?ts=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         lastStations = flattenStations(data);
