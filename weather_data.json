@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-26 08:50",
+  "update_time": "2026-12-26 15:00",
   "counts": {
     "澳門": 17,
     "橫琴": 7,
-    "珠海": 133,
-    "香港": 47
+    "珠海": 130,
+    "香港": 48
   },
   "errors": [],
   "stations": [
@@ -15,9 +15,9 @@
       "lon": 113.544967,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 9.0,
-      "wind_kt": 4.86,
+      "temp": 12.0,
+      "wind_speed": 13.3,
+      "wind_kt": 7.18,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -28,11 +28,11 @@
       "lon": 113.560261,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 10.8,
-      "wind_kt": 5.83,
-      "wind_dir": "NW",
-      "wind_deg": 315.0
+      "temp": 12.6,
+      "wind_speed": 11.2,
+      "wind_kt": 6.05,
+      "wind_dir": "NNW",
+      "wind_deg": 337.5
     },
     {
       "source": "澳門",
@@ -41,9 +41,9 @@
       "lon": 113.542226,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 18.4,
-      "wind_kt": 9.94,
+      "temp": 11.7,
+      "wind_speed": 17.6,
+      "wind_kt": 9.5,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -54,9 +54,9 @@
       "lon": 113.558233,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 25.9,
-      "wind_kt": 13.98,
+      "temp": 12.5,
+      "wind_speed": 15.1,
+      "wind_kt": 8.15,
       "wind_dir": "NNW",
       "wind_deg": 337.5
     },
@@ -67,9 +67,9 @@
       "lon": 113.530564,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 20.9,
-      "wind_kt": 11.29,
+      "temp": 12.2,
+      "wind_speed": 16.9,
+      "wind_kt": 9.13,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -80,11 +80,11 @@
       "lon": 113.568968,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.5,
-      "wind_speed": 29.5,
-      "wind_kt": 15.93,
-      "wind_dir": "N",
-      "wind_deg": 0.0
+      "temp": 11.3,
+      "wind_speed": 23.0,
+      "wind_kt": 12.42,
+      "wind_dir": "NNE",
+      "wind_deg": 22.5
     },
     {
       "source": "澳門",
@@ -93,9 +93,9 @@
       "lon": 113.542488,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 13.3,
-      "wind_kt": 7.18,
+      "temp": 12.4,
+      "wind_speed": 13.0,
+      "wind_kt": 7.02,
       "wind_dir": "NNW",
       "wind_deg": 337.5
     },
@@ -106,9 +106,9 @@
       "lon": 113.546909,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
-      "wind_speed": 20.9,
-      "wind_kt": 11.29,
+      "temp": 12.3,
+      "wind_speed": 18.7,
+      "wind_kt": 10.1,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -119,9 +119,9 @@
       "lon": 113.580201,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 43.6,
-      "wind_kt": 23.54,
+      "temp": 12.0,
+      "wind_speed": 29.9,
+      "wind_kt": 16.14,
       "wind_dir": "NNE",
       "wind_deg": 22.5
     },
@@ -132,11 +132,11 @@
       "lon": 113.551101,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 10.4,
-      "wind_kt": 5.62,
-      "wind_dir": "N",
-      "wind_deg": 0.0
+      "temp": 12.2,
+      "wind_speed": 9.4,
+      "wind_kt": 5.08,
+      "wind_dir": "NE",
+      "wind_deg": 45.0
     },
     {
       "source": "澳門",
@@ -146,8 +146,8 @@
       "is_bridge": true,
       "type": "bridge",
       "temp": null,
-      "wind_speed": 31.0,
-      "wind_kt": 16.74,
+      "wind_speed": 25.9,
+      "wind_kt": 13.98,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -159,10 +159,10 @@
       "is_bridge": true,
       "type": "bridge",
       "temp": null,
-      "wind_speed": 32.4,
-      "wind_kt": 17.49,
-      "wind_dir": "N",
-      "wind_deg": 0.0
+      "wind_speed": 28.4,
+      "wind_kt": 15.33,
+      "wind_dir": "NNE",
+      "wind_deg": 22.5
     },
     {
       "source": "澳門",
@@ -172,8 +172,8 @@
       "is_bridge": true,
       "type": "bridge",
       "temp": null,
-      "wind_speed": 32.0,
-      "wind_kt": 17.28,
+      "wind_speed": 26.3,
+      "wind_kt": 14.2,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -185,8 +185,8 @@
       "is_bridge": true,
       "type": "bridge",
       "temp": null,
-      "wind_speed": 31.3,
-      "wind_kt": 16.9,
+      "wind_speed": 29.5,
+      "wind_kt": 15.93,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -198,8 +198,8 @@
       "is_bridge": true,
       "type": "bridge",
       "temp": null,
-      "wind_speed": 20.2,
-      "wind_kt": 10.91,
+      "wind_speed": 21.6,
+      "wind_kt": 11.66,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -211,8 +211,8 @@
       "is_bridge": true,
       "type": "bridge",
       "temp": null,
-      "wind_speed": 28.8,
-      "wind_kt": 15.55,
+      "wind_speed": 25.9,
+      "wind_kt": 13.98,
       "wind_dir": "NNE",
       "wind_deg": 22.5
     },
@@ -224,8 +224,8 @@
       "is_bridge": true,
       "type": "bridge",
       "temp": null,
-      "wind_speed": 35.6,
-      "wind_kt": 19.22,
+      "wind_speed": 31.7,
+      "wind_kt": 17.12,
       "wind_dir": "N",
       "wind_deg": 0.0
     },
@@ -236,10 +236,10 @@
       "lon": 113.528056,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 28.1,
-      "wind_kt": 15.17,
-      "wind_dir": "東北偏北",
+      "temp": 12.1,
+      "wind_speed": 24.5,
+      "wind_kt": 13.23,
+      "wind_dir": "北",
       "wind_deg": null
     },
     {
@@ -249,10 +249,10 @@
       "lon": 113.5125,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 21.2,
-      "wind_kt": 11.45,
-      "wind_dir": "東北偏北",
+      "temp": 11.9,
+      "wind_speed": 19.4,
+      "wind_kt": 10.48,
+      "wind_dir": "北",
       "wind_deg": null
     },
     {
@@ -262,9 +262,9 @@
       "lon": 113.436389,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 18.7,
-      "wind_kt": 10.1,
+      "temp": 12.4,
+      "wind_speed": 16.9,
+      "wind_kt": 9.13,
       "wind_dir": "東北偏北",
       "wind_deg": null
     },
@@ -275,9 +275,9 @@
       "lon": 113.455833,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 16.9,
-      "wind_kt": 9.13,
+      "temp": 12.1,
+      "wind_speed": 19.4,
+      "wind_kt": 10.48,
       "wind_dir": "東北偏北",
       "wind_deg": null
     },
@@ -288,10 +288,10 @@
       "lon": 113.483333,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 8.6,
-      "wind_kt": 4.64,
-      "wind_dir": "北",
+      "temp": 11.9,
+      "wind_speed": 10.1,
+      "wind_kt": 5.45,
+      "wind_dir": "東北",
       "wind_deg": null
     },
     {
@@ -301,9 +301,9 @@
       "lon": 113.466667,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 23.4,
-      "wind_kt": 12.63,
+      "temp": 11.9,
+      "wind_speed": 17.3,
+      "wind_kt": 9.34,
       "wind_dir": "東北",
       "wind_deg": null
     },
@@ -314,10 +314,10 @@
       "lon": 113.524444,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
-      "wind_speed": 17.6,
-      "wind_kt": 9.5,
-      "wind_dir": "北",
+      "temp": 12.1,
+      "wind_speed": 15.8,
+      "wind_kt": 8.53,
+      "wind_dir": "西北偏北",
       "wind_deg": null
     },
     {
@@ -327,24 +327,11 @@
       "lon": 113.1666,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 21.6,
-      "wind_kt": 11.66,
-      "wind_dir": 357,
-      "wind_deg": 357.0
-    },
-    {
-      "source": "珠海",
-      "name": "香洲区前山街道气象观测站",
-      "lat": 22.25639,
-      "lon": 113.51722,
-      "is_bridge": false,
-      "type": "station",
-      "temp": 11.3,
-      "wind_speed": 10.4,
-      "wind_kt": 5.62,
-      "wind_dir": 40,
-      "wind_deg": 40.0
+      "temp": 12.7,
+      "wind_speed": 15.5,
+      "wind_kt": 8.37,
+      "wind_dir": 17,
+      "wind_deg": 17.0
     },
     {
       "source": "珠海",
@@ -353,24 +340,11 @@
       "lon": 113.2056,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
-      "wind_speed": 19.4,
-      "wind_kt": 10.48,
+      "temp": 12.3,
+      "wind_speed": 16.2,
+      "wind_kt": 8.75,
       "wind_dir": 7,
       "wind_deg": 7.0
-    },
-    {
-      "source": "珠海",
-      "name": "香洲区担杆镇三门岛主站气象观测站",
-      "lat": 22.0414,
-      "lon": 113.9944,
-      "is_bridge": false,
-      "type": "station",
-      "temp": 11.5,
-      "wind_speed": 47.5,
-      "wind_kt": 25.65,
-      "wind_dir": 13,
-      "wind_deg": 13.0
     },
     {
       "source": "珠海",
@@ -379,24 +353,11 @@
       "lon": 113.9943,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.8,
-      "wind_speed": 46.8,
-      "wind_kt": 25.27,
-      "wind_dir": 16,
-      "wind_deg": 16.0
-    },
-    {
-      "source": "珠海",
-      "name": "斗门区井岸镇西湾村气象观测站",
-      "lat": 22.2297,
-      "lon": 113.2636,
-      "is_bridge": false,
-      "type": "station",
-      "temp": null,
-      "wind_speed": 16.2,
-      "wind_kt": 8.75,
-      "wind_dir": 28,
-      "wind_deg": 28.0
+      "temp": 12.2,
+      "wind_speed": 36.4,
+      "wind_kt": 19.65,
+      "wind_dir": 17,
+      "wind_deg": 17.0
     },
     {
       "source": "珠海",
@@ -405,11 +366,11 @@
       "lon": 113.1785,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 20.9,
-      "wind_kt": 11.29,
-      "wind_dir": 1,
-      "wind_deg": 1.0
+      "temp": 12.6,
+      "wind_speed": 19.4,
+      "wind_kt": 10.48,
+      "wind_dir": 14,
+      "wind_deg": 14.0
     },
     {
       "source": "珠海",
@@ -419,10 +380,10 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 11.2,
-      "wind_kt": 6.05,
-      "wind_dir": 26,
-      "wind_deg": 26.0
+      "wind_speed": 11.5,
+      "wind_kt": 6.21,
+      "wind_dir": 24,
+      "wind_deg": 24.0
     },
     {
       "source": "珠海",
@@ -444,11 +405,11 @@
       "lon": 113.1875,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.6,
-      "wind_speed": 25.9,
-      "wind_kt": 13.98,
-      "wind_dir": 348,
-      "wind_deg": 348.0
+      "temp": 12.4,
+      "wind_speed": 20.9,
+      "wind_kt": 11.29,
+      "wind_dir": 358,
+      "wind_deg": 358.0
     },
     {
       "source": "珠海",
@@ -457,11 +418,11 @@
       "lon": 113.2492,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
-      "wind_speed": 15.1,
-      "wind_kt": 8.15,
-      "wind_dir": 2,
-      "wind_deg": 2.0
+      "temp": 12.7,
+      "wind_speed": 8.6,
+      "wind_kt": 4.64,
+      "wind_dir": 349,
+      "wind_deg": 349.0
     },
     {
       "source": "珠海",
@@ -470,11 +431,11 @@
       "lon": 113.1511,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 29.5,
-      "wind_kt": 15.93,
-      "wind_dir": 0,
-      "wind_deg": 0.0
+      "temp": 12.7,
+      "wind_speed": 22.0,
+      "wind_kt": 11.88,
+      "wind_dir": 8,
+      "wind_deg": 8.0
     },
     {
       "source": "珠海",
@@ -483,11 +444,11 @@
       "lon": 113.21389,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
-      "wind_speed": 9.4,
-      "wind_kt": 5.08,
-      "wind_dir": 9,
-      "wind_deg": 9.0
+      "temp": 12.8,
+      "wind_speed": 7.9,
+      "wind_kt": 4.27,
+      "wind_dir": 22,
+      "wind_deg": 22.0
     },
     {
       "source": "珠海",
@@ -496,11 +457,11 @@
       "lon": 113.2011,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.7,
-      "wind_speed": 16.2,
-      "wind_kt": 8.75,
-      "wind_dir": 11,
-      "wind_deg": 11.0
+      "temp": 12.4,
+      "wind_speed": 13.7,
+      "wind_kt": 7.4,
+      "wind_dir": 30,
+      "wind_deg": 30.0
     },
     {
       "source": "珠海",
@@ -509,11 +470,11 @@
       "lon": 113.43083,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
-      "wind_speed": 31.0,
-      "wind_kt": 16.74,
-      "wind_dir": 17,
-      "wind_deg": 17.0
+      "temp": 11.9,
+      "wind_speed": 19.4,
+      "wind_kt": 10.48,
+      "wind_dir": 19,
+      "wind_deg": 19.0
     },
     {
       "source": "珠海",
@@ -522,7 +483,7 @@
       "lon": 113.3714,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.7,
+      "temp": 12.9,
       "wind_speed": 0.0,
       "wind_kt": 0.0,
       "wind_dir": 0,
@@ -535,9 +496,9 @@
       "lon": 113.3425,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 21.6,
-      "wind_kt": 11.66,
+      "temp": 12.4,
+      "wind_speed": 17.6,
+      "wind_kt": 9.5,
       "wind_dir": 19,
       "wind_deg": 19.0
     },
@@ -549,10 +510,10 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 25.2,
-      "wind_kt": 13.61,
-      "wind_dir": 349,
-      "wind_deg": 349.0
+      "wind_speed": 23.4,
+      "wind_kt": 12.63,
+      "wind_dir": 355,
+      "wind_deg": 355.0
     },
     {
       "source": "珠海",
@@ -561,11 +522,11 @@
       "lon": 113.1483,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 13.0,
-      "wind_kt": 7.02,
-      "wind_dir": 8,
-      "wind_deg": 8.0
+      "temp": 12.7,
+      "wind_speed": 10.1,
+      "wind_kt": 5.45,
+      "wind_dir": 72,
+      "wind_deg": 72.0
     },
     {
       "source": "珠海",
@@ -574,11 +535,11 @@
       "lon": 113.2828,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 11.9,
-      "wind_kt": 6.43,
-      "wind_dir": 332,
-      "wind_deg": 332.0
+      "temp": 12.4,
+      "wind_speed": 8.6,
+      "wind_kt": 4.64,
+      "wind_dir": 29,
+      "wind_deg": 29.0
     },
     {
       "source": "珠海",
@@ -587,24 +548,11 @@
       "lon": 113.2769,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 17.6,
-      "wind_kt": 9.5,
-      "wind_dir": 29,
-      "wind_deg": 29.0
-    },
-    {
-      "source": "珠海",
-      "name": "斗门区斗门镇大赤坎气象观测站",
-      "lat": 22.2786,
-      "lon": 113.2347,
-      "is_bridge": false,
-      "type": "station",
-      "temp": null,
-      "wind_speed": 29.5,
-      "wind_kt": 15.93,
-      "wind_dir": 5,
-      "wind_deg": 5.0
+      "temp": 12.4,
+      "wind_speed": 15.5,
+      "wind_kt": 8.37,
+      "wind_dir": 32,
+      "wind_deg": 32.0
     },
     {
       "source": "珠海",
@@ -613,24 +561,11 @@
       "lon": 113.2889,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 7.9,
-      "wind_kt": 4.27,
-      "wind_dir": 7,
-      "wind_deg": 7.0
-    },
-    {
-      "source": "珠海",
-      "name": "金湾区三灶镇国际健康港气象观测站",
-      "lat": 22.0486,
-      "lon": 113.3225,
-      "is_bridge": false,
-      "type": "station",
-      "temp": 10.9,
-      "wind_speed": 9.7,
-      "wind_kt": 5.24,
-      "wind_dir": 287,
-      "wind_deg": 287.0
+      "temp": 12.3,
+      "wind_speed": 5.4,
+      "wind_kt": 2.92,
+      "wind_dir": 54,
+      "wind_deg": 54.0
     },
     {
       "source": "珠海",
@@ -639,9 +574,9 @@
       "lon": 113.2342,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 12.2,
-      "wind_kt": 6.59,
+      "temp": 12.1,
+      "wind_speed": 11.5,
+      "wind_kt": 6.21,
       "wind_dir": 9,
       "wind_deg": 9.0
     },
@@ -652,11 +587,24 @@
       "lon": 113.3525,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 19.1,
-      "wind_kt": 10.31,
-      "wind_dir": 10,
-      "wind_deg": 10.0
+      "temp": 12.5,
+      "wind_speed": 15.1,
+      "wind_kt": 8.15,
+      "wind_dir": 13,
+      "wind_deg": 13.0
+    },
+    {
+      "source": "珠海",
+      "name": "香洲区湾仔街道湾仔中学气象观测站",
+      "lat": 22.2042,
+      "lon": 113.5253,
+      "is_bridge": false,
+      "type": "station",
+      "temp": 11.9,
+      "wind_speed": 23.8,
+      "wind_kt": 12.85,
+      "wind_dir": 350,
+      "wind_deg": 350.0
     },
     {
       "source": "珠海",
@@ -665,11 +613,24 @@
       "lon": 114.0111,
       "is_bridge": false,
       "type": "station",
-      "temp": 13.1,
-      "wind_speed": 42.8,
-      "wind_kt": 23.11,
-      "wind_dir": 355,
-      "wind_deg": 355.0
+      "temp": 13.0,
+      "wind_speed": 37.4,
+      "wind_kt": 20.19,
+      "wind_dir": 357,
+      "wind_deg": 357.0
+    },
+    {
+      "source": "珠海",
+      "name": "香洲区吉大街道九洲岛气象观测站",
+      "lat": 22.2394,
+      "lon": 113.6111,
+      "is_bridge": false,
+      "type": "station",
+      "temp": 12.5,
+      "wind_speed": 13.0,
+      "wind_kt": 7.02,
+      "wind_dir": 263,
+      "wind_deg": 263.0
     },
     {
       "source": "珠海",
@@ -678,24 +639,11 @@
       "lon": 113.5406,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 10.4,
-      "wind_kt": 5.62,
-      "wind_dir": 1,
-      "wind_deg": 1.0
-    },
-    {
-      "source": "珠海",
-      "name": "香洲区南屏镇广昌泵站气象观测站",
-      "lat": 22.2047,
-      "lon": 113.4139,
-      "is_bridge": false,
-      "type": "station",
-      "temp": 10.8,
-      "wind_speed": 31.0,
-      "wind_kt": 16.74,
-      "wind_dir": 31,
-      "wind_deg": 31.0
+      "temp": 12.5,
+      "wind_speed": 9.4,
+      "wind_kt": 5.08,
+      "wind_dir": 15,
+      "wind_deg": 15.0
     },
     {
       "source": "珠海",
@@ -704,24 +652,11 @@
       "lon": 113.8217,
       "is_bridge": false,
       "type": "station",
-      "temp": 9.7,
-      "wind_speed": 44.6,
-      "wind_kt": 24.08,
-      "wind_dir": 355,
-      "wind_deg": 355.0
-    },
-    {
-      "source": "珠海",
-      "name": "香洲区唐家湾镇淇澳国家气象观测站",
-      "lat": 22.3978,
-      "lon": 113.63,
-      "is_bridge": false,
-      "type": "station",
-      "temp": 11.4,
-      "wind_speed": 10.8,
-      "wind_kt": 5.83,
-      "wind_dir": 328,
-      "wind_deg": 328.0
+      "temp": 10.1,
+      "wind_speed": 34.2,
+      "wind_kt": 18.47,
+      "wind_dir": 359,
+      "wind_deg": 359.0
     },
     {
       "source": "珠海",
@@ -730,11 +665,11 @@
       "lon": 113.2628,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 25.2,
-      "wind_kt": 13.61,
-      "wind_dir": 6,
-      "wind_deg": 6.0
+      "temp": 12.6,
+      "wind_speed": 23.8,
+      "wind_kt": 12.85,
+      "wind_dir": 12,
+      "wind_deg": 12.0
     },
     {
       "source": "珠海",
@@ -743,11 +678,11 @@
       "lon": 113.2473,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
-      "wind_speed": 23.8,
-      "wind_kt": 12.85,
-      "wind_dir": 12,
-      "wind_deg": 12.0
+      "temp": 12.6,
+      "wind_speed": 18.0,
+      "wind_kt": 9.72,
+      "wind_dir": 25,
+      "wind_deg": 25.0
     },
     {
       "source": "珠海",
@@ -756,11 +691,11 @@
       "lon": 113.1744,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 35.6,
-      "wind_kt": 19.22,
-      "wind_dir": 14,
-      "wind_deg": 14.0
+      "temp": 12.2,
+      "wind_speed": 33.8,
+      "wind_kt": 18.25,
+      "wind_dir": 18,
+      "wind_deg": 18.0
     },
     {
       "source": "珠海",
@@ -769,11 +704,11 @@
       "lon": 113.5725,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 23.0,
-      "wind_kt": 12.42,
-      "wind_dir": 352,
-      "wind_deg": 352.0
+      "temp": 12.1,
+      "wind_speed": 19.1,
+      "wind_kt": 10.31,
+      "wind_dir": 345,
+      "wind_deg": 345.0
     },
     {
       "source": "珠海",
@@ -782,11 +717,11 @@
       "lon": 113.7817,
       "is_bridge": false,
       "type": "station",
-      "temp": 12.0,
-      "wind_speed": 33.5,
-      "wind_kt": 18.09,
-      "wind_dir": 18,
-      "wind_deg": 18.0
+      "temp": 12.7,
+      "wind_speed": 28.4,
+      "wind_kt": 15.33,
+      "wind_dir": 9,
+      "wind_deg": 9.0
     },
     {
       "source": "珠海",
@@ -795,11 +730,11 @@
       "lon": 113.2733,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.7,
-      "wind_speed": 17.6,
-      "wind_kt": 9.5,
-      "wind_dir": 340,
-      "wind_deg": 340.0
+      "temp": 12.3,
+      "wind_speed": 14.4,
+      "wind_kt": 7.78,
+      "wind_dir": 1,
+      "wind_deg": 1.0
     },
     {
       "source": "珠海",
@@ -808,11 +743,11 @@
       "lon": 113.37,
       "is_bridge": false,
       "type": "station",
-      "temp": 8.8,
-      "wind_speed": 24.8,
-      "wind_kt": 13.39,
-      "wind_dir": 339,
-      "wind_deg": 339.0
+      "temp": 9.8,
+      "wind_speed": 15.8,
+      "wind_kt": 8.53,
+      "wind_dir": 354,
+      "wind_deg": 354.0
     },
     {
       "source": "珠海",
@@ -821,11 +756,24 @@
       "lon": 113.1083,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 17.6,
-      "wind_kt": 9.5,
-      "wind_dir": 357,
-      "wind_deg": 357.0
+      "temp": 13.0,
+      "wind_speed": 19.1,
+      "wind_kt": 10.31,
+      "wind_dir": 1,
+      "wind_deg": 1.0
+    },
+    {
+      "source": "珠海",
+      "name": "金湾区平沙镇前西居委会气象观测站",
+      "lat": 22.0611,
+      "lon": 113.145,
+      "is_bridge": false,
+      "type": "station",
+      "temp": 12.5,
+      "wind_speed": 16.6,
+      "wind_kt": 8.96,
+      "wind_dir": 2,
+      "wind_deg": 2.0
     },
     {
       "source": "珠海",
@@ -834,11 +782,11 @@
       "lon": 113.3853,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 39.6,
-      "wind_kt": 21.38,
-      "wind_dir": 347,
-      "wind_deg": 347.0
+      "temp": 12.3,
+      "wind_speed": 28.1,
+      "wind_kt": 15.17,
+      "wind_dir": 354,
+      "wind_deg": 354.0
     },
     {
       "source": "珠海",
@@ -847,11 +795,11 @@
       "lon": 113.5856,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 10.4,
-      "wind_kt": 5.62,
-      "wind_dir": 354,
-      "wind_deg": 354.0
+      "temp": 12.4,
+      "wind_speed": 11.2,
+      "wind_kt": 6.05,
+      "wind_dir": 16,
+      "wind_deg": 16.0
     },
     {
       "source": "珠海",
@@ -860,11 +808,24 @@
       "lon": 114.0247,
       "is_bridge": false,
       "type": "station",
-      "temp": 12.4,
-      "wind_speed": 24.8,
-      "wind_kt": 13.39,
-      "wind_dir": 1,
-      "wind_deg": 1.0
+      "temp": 12.8,
+      "wind_speed": 17.3,
+      "wind_kt": 9.34,
+      "wind_dir": 16,
+      "wind_deg": 16.0
+    },
+    {
+      "source": "珠海",
+      "name": "斗门区斗门镇小赤坎气象观测站",
+      "lat": 22.2817,
+      "lon": 113.2052,
+      "is_bridge": false,
+      "type": "station",
+      "temp": null,
+      "wind_speed": 20.9,
+      "wind_kt": 11.29,
+      "wind_dir": 16,
+      "wind_deg": 16.0
     },
     {
       "source": "珠海",
@@ -873,11 +834,11 @@
       "lon": 113.2033,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 25.9,
-      "wind_kt": 13.98,
-      "wind_dir": 8,
-      "wind_deg": 8.0
+      "temp": 12.2,
+      "wind_speed": 19.8,
+      "wind_kt": 10.69,
+      "wind_dir": 14,
+      "wind_deg": 14.0
     },
     {
       "source": "珠海",
@@ -886,9 +847,9 @@
       "lon": 113.3375,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 22.7,
-      "wind_kt": 12.26,
+      "temp": 12.2,
+      "wind_speed": 18.0,
+      "wind_kt": 9.72,
       "wind_dir": 10,
       "wind_deg": 10.0
     },
@@ -900,10 +861,23 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 15.1,
-      "wind_kt": 8.15,
-      "wind_dir": 327,
-      "wind_deg": 327.0
+      "wind_speed": 9.4,
+      "wind_kt": 5.08,
+      "wind_dir": 3,
+      "wind_deg": 3.0
+    },
+    {
+      "source": "珠海",
+      "name": "斗门区井岸镇草蓢村气象观测站",
+      "lat": 22.1575,
+      "lon": 113.2561,
+      "is_bridge": false,
+      "type": "station",
+      "temp": 12.3,
+      "wind_speed": 19.1,
+      "wind_kt": 10.31,
+      "wind_dir": 21,
+      "wind_deg": 21.0
     },
     {
       "source": "珠海",
@@ -912,11 +886,11 @@
       "lon": 113.2239,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 19.4,
-      "wind_kt": 10.48,
-      "wind_dir": 9,
-      "wind_deg": 9.0
+      "temp": 12.7,
+      "wind_speed": 14.8,
+      "wind_kt": 7.99,
+      "wind_dir": 12,
+      "wind_deg": 12.0
     },
     {
       "source": "珠海",
@@ -925,11 +899,11 @@
       "lon": 113.1316,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
-      "wind_speed": 28.4,
-      "wind_kt": 15.33,
-      "wind_dir": 346,
-      "wind_deg": 346.0
+      "temp": 12.5,
+      "wind_speed": 24.1,
+      "wind_kt": 13.01,
+      "wind_dir": 348,
+      "wind_deg": 348.0
     },
     {
       "source": "珠海",
@@ -938,11 +912,11 @@
       "lon": 113.5031,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 14.0,
-      "wind_kt": 7.56,
-      "wind_dir": 306,
-      "wind_deg": 306.0
+      "temp": 12.0,
+      "wind_speed": 18.7,
+      "wind_kt": 10.1,
+      "wind_dir": 30,
+      "wind_deg": 30.0
     },
     {
       "source": "珠海",
@@ -977,11 +951,11 @@
       "lon": 113.2319,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 28.4,
-      "wind_kt": 15.33,
-      "wind_dir": 357,
-      "wind_deg": 357.0
+      "temp": 12.3,
+      "wind_speed": 23.4,
+      "wind_kt": 12.63,
+      "wind_dir": 2,
+      "wind_deg": 2.0
     },
     {
       "source": "珠海",
@@ -990,11 +964,11 @@
       "lon": 113.2089,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.7,
-      "wind_speed": 16.2,
-      "wind_kt": 8.75,
-      "wind_dir": 6,
-      "wind_deg": 6.0
+      "temp": 12.5,
+      "wind_speed": 14.0,
+      "wind_kt": 7.56,
+      "wind_dir": 5,
+      "wind_deg": 5.0
     },
     {
       "source": "珠海",
@@ -1003,11 +977,11 @@
       "lon": 113.2011,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 29.2,
-      "wind_kt": 15.77,
-      "wind_dir": 355,
-      "wind_deg": 355.0
+      "temp": 12.7,
+      "wind_speed": 25.2,
+      "wind_kt": 13.61,
+      "wind_dir": 353,
+      "wind_deg": 353.0
     },
     {
       "source": "珠海",
@@ -1016,11 +990,11 @@
       "lon": 113.2067,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 28.1,
-      "wind_kt": 15.17,
-      "wind_dir": 6,
-      "wind_deg": 6.0
+      "temp": 12.7,
+      "wind_speed": 23.0,
+      "wind_kt": 12.42,
+      "wind_dir": 9,
+      "wind_deg": 9.0
     },
     {
       "source": "珠海",
@@ -1029,11 +1003,11 @@
       "lon": 113.1928,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
-      "wind_speed": 22.0,
-      "wind_kt": 11.88,
-      "wind_dir": 23,
-      "wind_deg": 23.0
+      "temp": 12.5,
+      "wind_speed": 24.1,
+      "wind_kt": 13.01,
+      "wind_dir": 24,
+      "wind_deg": 24.0
     },
     {
       "source": "珠海",
@@ -1042,11 +1016,11 @@
       "lon": 113.1717,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 6.1,
-      "wind_kt": 3.29,
-      "wind_dir": 271,
-      "wind_deg": 271.0
+      "temp": 12.7,
+      "wind_speed": 6.5,
+      "wind_kt": 3.51,
+      "wind_dir": 199,
+      "wind_deg": 199.0
     },
     {
       "source": "珠海",
@@ -1055,11 +1029,11 @@
       "lon": 113.3619,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 24.5,
-      "wind_kt": 13.23,
-      "wind_dir": 332,
-      "wind_deg": 332.0
+      "temp": 12.3,
+      "wind_speed": 19.4,
+      "wind_kt": 10.48,
+      "wind_dir": 336,
+      "wind_deg": 336.0
     },
     {
       "source": "珠海",
@@ -1068,11 +1042,11 @@
       "lon": 113.3197,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 9.7,
-      "wind_kt": 5.24,
-      "wind_dir": 356,
-      "wind_deg": 356.0
+      "temp": 12.4,
+      "wind_speed": 8.3,
+      "wind_kt": 4.48,
+      "wind_dir": 358,
+      "wind_deg": 358.0
     },
     {
       "source": "珠海",
@@ -1081,11 +1055,11 @@
       "lon": 113.3222,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 23.4,
-      "wind_kt": 12.63,
-      "wind_dir": 5,
-      "wind_deg": 5.0
+      "temp": 12.4,
+      "wind_speed": 21.2,
+      "wind_kt": 11.45,
+      "wind_dir": 11,
+      "wind_deg": 11.0
     },
     {
       "source": "珠海",
@@ -1094,11 +1068,24 @@
       "lon": 113.2936,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 25.9,
-      "wind_kt": 13.98,
-      "wind_dir": 355,
-      "wind_deg": 355.0
+      "temp": 12.5,
+      "wind_speed": 19.4,
+      "wind_kt": 10.48,
+      "wind_dir": 356,
+      "wind_deg": 356.0
+    },
+    {
+      "source": "珠海",
+      "name": "斗门区白蕉镇竹洲小学气象观测站",
+      "lat": 22.3681,
+      "lon": 113.2675,
+      "is_bridge": false,
+      "type": "station",
+      "temp": null,
+      "wind_speed": 4.3,
+      "wind_kt": 2.32,
+      "wind_dir": 353,
+      "wind_deg": 353.0
     },
     {
       "source": "珠海",
@@ -1107,11 +1094,24 @@
       "lon": 113.2275,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 15.5,
-      "wind_kt": 8.37,
-      "wind_dir": 14,
-      "wind_deg": 14.0
+      "temp": 12.9,
+      "wind_speed": 14.4,
+      "wind_kt": 7.78,
+      "wind_dir": 8,
+      "wind_deg": 8.0
+    },
+    {
+      "source": "珠海",
+      "name": "斗门区乾务镇雷蛛垦区气象观测站",
+      "lat": 22.1672,
+      "lon": 113.1247,
+      "is_bridge": false,
+      "type": "station",
+      "temp": 12.3,
+      "wind_speed": 13.7,
+      "wind_kt": 7.4,
+      "wind_dir": 40,
+      "wind_deg": 40.0
     },
     {
       "source": "珠海",
@@ -1121,10 +1121,10 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 19.4,
-      "wind_kt": 10.48,
-      "wind_dir": 20,
-      "wind_deg": 20.0
+      "wind_speed": 12.6,
+      "wind_kt": 6.8,
+      "wind_dir": 23,
+      "wind_deg": 23.0
     },
     {
       "source": "珠海",
@@ -1133,11 +1133,11 @@
       "lon": 113.28,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 20.2,
-      "wind_kt": 10.91,
-      "wind_dir": 7,
-      "wind_deg": 7.0
+      "temp": 12.4,
+      "wind_speed": 14.4,
+      "wind_kt": 7.78,
+      "wind_dir": 17,
+      "wind_deg": 17.0
     },
     {
       "source": "珠海",
@@ -1146,11 +1146,11 @@
       "lon": 114.0289,
       "is_bridge": false,
       "type": "station",
-      "temp": 12.4,
-      "wind_speed": 11.5,
-      "wind_kt": 6.21,
-      "wind_dir": 226,
-      "wind_deg": 226.0
+      "temp": 12.8,
+      "wind_speed": 12.6,
+      "wind_kt": 6.8,
+      "wind_dir": 188,
+      "wind_deg": 188.0
     },
     {
       "source": "珠海",
@@ -1159,11 +1159,11 @@
       "lon": 113.5233,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 7.9,
-      "wind_kt": 4.27,
-      "wind_dir": 21,
-      "wind_deg": 21.0
+      "temp": 12.5,
+      "wind_speed": 6.8,
+      "wind_kt": 3.67,
+      "wind_dir": 26,
+      "wind_deg": 26.0
     },
     {
       "source": "珠海",
@@ -1172,11 +1172,11 @@
       "lon": 113.5489,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 24.1,
-      "wind_kt": 13.01,
-      "wind_dir": 2,
-      "wind_deg": 2.0
+      "temp": 12.0,
+      "wind_speed": 24.8,
+      "wind_kt": 13.39,
+      "wind_dir": 358,
+      "wind_deg": 358.0
     },
     {
       "source": "珠海",
@@ -1185,11 +1185,11 @@
       "lon": 113.5356,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 14.0,
-      "wind_kt": 7.56,
-      "wind_dir": 21,
-      "wind_deg": 21.0
+      "temp": 11.9,
+      "wind_speed": 16.9,
+      "wind_kt": 9.13,
+      "wind_dir": 34,
+      "wind_deg": 34.0
     },
     {
       "source": "珠海",
@@ -1198,11 +1198,11 @@
       "lon": 113.6106,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 28.8,
-      "wind_kt": 15.55,
-      "wind_dir": 8,
-      "wind_deg": 8.0
+      "temp": 12.0,
+      "wind_speed": 24.8,
+      "wind_kt": 13.39,
+      "wind_dir": 13,
+      "wind_deg": 13.0
     },
     {
       "source": "珠海",
@@ -1211,11 +1211,11 @@
       "lon": 113.3694,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 25.9,
-      "wind_kt": 13.98,
-      "wind_dir": 9999,
-      "wind_deg": null
+      "temp": 12.4,
+      "wind_speed": 25.6,
+      "wind_kt": 13.82,
+      "wind_dir": 9,
+      "wind_deg": 9.0
     },
     {
       "source": "珠海",
@@ -1224,11 +1224,11 @@
       "lon": 113.2081,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
+      "temp": 12.7,
       "wind_speed": 16.9,
       "wind_kt": 9.13,
-      "wind_dir": 17,
-      "wind_deg": 17.0
+      "wind_dir": 20,
+      "wind_deg": 20.0
     },
     {
       "source": "珠海",
@@ -1237,11 +1237,11 @@
       "lon": 113.5269,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 9.7,
-      "wind_kt": 5.24,
-      "wind_dir": 353,
-      "wind_deg": 353.0
+      "temp": 12.0,
+      "wind_speed": 12.2,
+      "wind_kt": 6.59,
+      "wind_dir": 347,
+      "wind_deg": 347.0
     },
     {
       "source": "珠海",
@@ -1250,24 +1250,11 @@
       "lon": 113.1858,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
+      "temp": 12.5,
       "wind_speed": 19.8,
       "wind_kt": 10.69,
-      "wind_dir": 353,
-      "wind_deg": 353.0
-    },
-    {
-      "source": "珠海",
-      "name": "斗门区乾务镇雷蛛公园气象观测站",
-      "lat": 22.1967,
-      "lon": 113.1131,
-      "is_bridge": false,
-      "type": "station",
-      "temp": 10.8,
-      "wind_speed": 17.3,
-      "wind_kt": 9.34,
-      "wind_dir": 357,
-      "wind_deg": 357.0
+      "wind_dir": 5,
+      "wind_deg": 5.0
     },
     {
       "source": "珠海",
@@ -1276,9 +1263,9 @@
       "lon": 114.0111,
       "is_bridge": false,
       "type": "station",
-      "temp": 13.1,
-      "wind_speed": 39.2,
-      "wind_kt": 21.17,
+      "temp": 13.2,
+      "wind_speed": 34.6,
+      "wind_kt": 18.68,
       "wind_dir": 16,
       "wind_deg": 16.0
     },
@@ -1289,11 +1276,11 @@
       "lon": 113.3264,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 15.8,
-      "wind_kt": 8.53,
-      "wind_dir": 10,
-      "wind_deg": 10.0
+      "temp": 12.4,
+      "wind_speed": 13.0,
+      "wind_kt": 7.02,
+      "wind_dir": 12,
+      "wind_deg": 12.0
     },
     {
       "source": "珠海",
@@ -1302,11 +1289,11 @@
       "lon": 113.5253,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
-      "wind_speed": 26.6,
-      "wind_kt": 14.36,
-      "wind_dir": 6,
-      "wind_deg": 6.0
+      "temp": 11.8,
+      "wind_speed": 23.0,
+      "wind_kt": 12.42,
+      "wind_dir": 21,
+      "wind_deg": 21.0
     },
     {
       "source": "珠海",
@@ -1315,11 +1302,11 @@
       "lon": 113.5403,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 11.5,
-      "wind_kt": 6.21,
-      "wind_dir": 352,
-      "wind_deg": 352.0
+      "temp": 12.1,
+      "wind_speed": 10.8,
+      "wind_kt": 5.83,
+      "wind_dir": 22,
+      "wind_deg": 22.0
     },
     {
       "source": "珠海",
@@ -1329,10 +1316,10 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 11.9,
-      "wind_kt": 6.43,
-      "wind_dir": 39,
-      "wind_deg": 39.0
+      "wind_speed": 14.8,
+      "wind_kt": 7.99,
+      "wind_dir": 44,
+      "wind_deg": 44.0
     },
     {
       "source": "珠海",
@@ -1341,11 +1328,11 @@
       "lon": 113.59361,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 12.2,
-      "wind_kt": 6.59,
-      "wind_dir": 340,
-      "wind_deg": 340.0
+      "temp": 12.2,
+      "wind_speed": 9.7,
+      "wind_kt": 5.24,
+      "wind_dir": 2,
+      "wind_deg": 2.0
     },
     {
       "source": "珠海",
@@ -1354,11 +1341,11 @@
       "lon": 113.6061,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 49.0,
-      "wind_kt": 26.46,
-      "wind_dir": 12,
-      "wind_deg": 12.0
+      "temp": 11.9,
+      "wind_speed": 42.8,
+      "wind_kt": 23.11,
+      "wind_dir": 22,
+      "wind_deg": 22.0
     },
     {
       "source": "珠海",
@@ -1367,11 +1354,11 @@
       "lon": 113.6083,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 55.8,
-      "wind_kt": 30.13,
-      "wind_dir": 350,
-      "wind_deg": 350.0
+      "temp": 11.9,
+      "wind_speed": 46.8,
+      "wind_kt": 25.27,
+      "wind_dir": 1,
+      "wind_deg": 1.0
     },
     {
       "source": "珠海",
@@ -1380,11 +1367,11 @@
       "lon": 113.6394,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 56.2,
-      "wind_kt": 30.35,
-      "wind_dir": 27,
-      "wind_deg": 27.0
+      "temp": 11.9,
+      "wind_speed": 49.0,
+      "wind_kt": 26.46,
+      "wind_dir": 29,
+      "wind_deg": 29.0
     },
     {
       "source": "珠海",
@@ -1394,10 +1381,10 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 61.9,
-      "wind_kt": 33.42,
-      "wind_dir": 353,
-      "wind_deg": 353.0
+      "wind_speed": 55.1,
+      "wind_kt": 29.75,
+      "wind_dir": 357,
+      "wind_deg": 357.0
     },
     {
       "source": "珠海",
@@ -1406,11 +1393,11 @@
       "lon": 113.7061,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 60.1,
-      "wind_kt": 32.45,
-      "wind_dir": 31,
-      "wind_deg": 31.0
+      "temp": 11.8,
+      "wind_speed": 59.4,
+      "wind_kt": 32.07,
+      "wind_dir": 36,
+      "wind_deg": 36.0
     },
     {
       "source": "珠海",
@@ -1419,24 +1406,11 @@
       "lon": 113.7189,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 56.2,
-      "wind_kt": 30.35,
-      "wind_dir": 19,
-      "wind_deg": 19.0
-    },
-    {
-      "source": "珠海",
-      "name": "港珠澳大桥K4510气象观测站",
-      "lat": 22.2828,
-      "lon": 113.7472,
-      "is_bridge": false,
-      "type": "station",
-      "temp": null,
-      "wind_speed": 46.4,
-      "wind_kt": 25.05,
-      "wind_dir": 26,
-      "wind_deg": 26.0
+      "temp": 11.6,
+      "wind_speed": 55.1,
+      "wind_kt": 29.75,
+      "wind_dir": 23,
+      "wind_deg": 23.0
     },
     {
       "source": "珠海",
@@ -1445,11 +1419,11 @@
       "lon": 113.7506,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 45.4,
-      "wind_kt": 24.51,
-      "wind_dir": 29,
-      "wind_deg": 29.0
+      "temp": 11.4,
+      "wind_speed": 40.0,
+      "wind_kt": 21.6,
+      "wind_dir": 31,
+      "wind_deg": 31.0
     },
     {
       "source": "珠海",
@@ -1458,11 +1432,11 @@
       "lon": 113.7769,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 47.5,
-      "wind_kt": 25.65,
-      "wind_dir": 21,
-      "wind_deg": 21.0
+      "temp": 12.0,
+      "wind_speed": 35.3,
+      "wind_kt": 19.06,
+      "wind_dir": 22,
+      "wind_deg": 22.0
     },
     {
       "source": "珠海",
@@ -1471,11 +1445,11 @@
       "lon": 113.4936,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 16.9,
-      "wind_kt": 9.13,
-      "wind_dir": 16,
-      "wind_deg": 16.0
+      "temp": 12.3,
+      "wind_speed": 19.4,
+      "wind_kt": 10.48,
+      "wind_dir": 38,
+      "wind_deg": 38.0
     },
     {
       "source": "珠海",
@@ -1484,11 +1458,11 @@
       "lon": 113.2971,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
+      "temp": 12.6,
       "wind_speed": 17.3,
       "wind_kt": 9.34,
-      "wind_dir": 20,
-      "wind_deg": 20.0
+      "wind_dir": 16,
+      "wind_deg": 16.0
     },
     {
       "source": "珠海",
@@ -1497,11 +1471,11 @@
       "lon": 113.2969,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
-      "wind_speed": 18.7,
-      "wind_kt": 10.1,
-      "wind_dir": 31,
-      "wind_deg": 31.0
+      "temp": 12.7,
+      "wind_speed": 19.4,
+      "wind_kt": 10.48,
+      "wind_dir": 27,
+      "wind_deg": 27.0
     },
     {
       "source": "珠海",
@@ -1510,11 +1484,11 @@
       "lon": 113.7233,
       "is_bridge": false,
       "type": "station",
-      "temp": 12.5,
-      "wind_speed": 55.8,
-      "wind_kt": 30.13,
-      "wind_dir": 7,
-      "wind_deg": 7.0
+      "temp": 13.0,
+      "wind_speed": 48.6,
+      "wind_kt": 26.24,
+      "wind_dir": 11,
+      "wind_deg": 11.0
     },
     {
       "source": "珠海",
@@ -1523,11 +1497,11 @@
       "lon": 113.585,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 19.8,
-      "wind_kt": 10.69,
-      "wind_dir": 61,
-      "wind_deg": 61.0
+      "temp": 12.1,
+      "wind_speed": 21.2,
+      "wind_kt": 11.45,
+      "wind_dir": 63,
+      "wind_deg": 63.0
     },
     {
       "source": "珠海",
@@ -1536,11 +1510,11 @@
       "lon": 113.5656,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.8,
-      "wind_speed": 12.6,
-      "wind_kt": 6.8,
-      "wind_dir": 10,
-      "wind_deg": 10.0
+      "temp": 11.6,
+      "wind_speed": 10.1,
+      "wind_kt": 5.45,
+      "wind_dir": 14,
+      "wind_deg": 14.0
     },
     {
       "source": "珠海",
@@ -1549,11 +1523,11 @@
       "lon": 113.7289,
       "is_bridge": false,
       "type": "station",
-      "temp": 9.8,
-      "wind_speed": 40.3,
-      "wind_kt": 21.76,
-      "wind_dir": 44,
-      "wind_deg": 44.0
+      "temp": 10.1,
+      "wind_speed": 37.8,
+      "wind_kt": 20.41,
+      "wind_dir": 52,
+      "wind_deg": 52.0
     },
     {
       "source": "珠海",
@@ -1562,11 +1536,11 @@
       "lon": 113.43,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 13.0,
-      "wind_kt": 7.02,
-      "wind_dir": 22,
-      "wind_deg": 22.0
+      "temp": 12.1,
+      "wind_speed": 12.6,
+      "wind_kt": 6.8,
+      "wind_dir": 26,
+      "wind_deg": 26.0
     },
     {
       "source": "珠海",
@@ -1575,11 +1549,11 @@
       "lon": 113.1331,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 27.4,
-      "wind_kt": 14.79,
-      "wind_dir": 30,
-      "wind_deg": 30.0
+      "temp": 13.2,
+      "wind_speed": 26.6,
+      "wind_kt": 14.36,
+      "wind_dir": 38,
+      "wind_deg": 38.0
     },
     {
       "source": "珠海",
@@ -1588,11 +1562,11 @@
       "lon": 113.1739,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 22.7,
-      "wind_kt": 12.26,
-      "wind_dir": 0,
-      "wind_deg": 0.0
+      "temp": 13.0,
+      "wind_speed": 20.2,
+      "wind_kt": 10.91,
+      "wind_dir": 4,
+      "wind_deg": 4.0
     },
     {
       "source": "珠海",
@@ -1601,11 +1575,11 @@
       "lon": 113.1332,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
+      "temp": 13.2,
       "wind_speed": 24.8,
       "wind_kt": 13.39,
-      "wind_dir": 20,
-      "wind_deg": 20.0
+      "wind_dir": 27,
+      "wind_deg": 27.0
     },
     {
       "source": "珠海",
@@ -1614,11 +1588,11 @@
       "lon": 113.2313,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 36.0,
-      "wind_kt": 19.44,
-      "wind_dir": 359,
-      "wind_deg": 359.0
+      "temp": 12.2,
+      "wind_speed": 19.8,
+      "wind_kt": 10.69,
+      "wind_dir": 354,
+      "wind_deg": 354.0
     },
     {
       "source": "珠海",
@@ -1627,11 +1601,11 @@
       "lon": 113.231285,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 32.8,
-      "wind_kt": 17.71,
-      "wind_dir": 343,
-      "wind_deg": 343.0
+      "temp": 12.2,
+      "wind_speed": 17.3,
+      "wind_kt": 9.34,
+      "wind_dir": 338,
+      "wind_deg": 338.0
     },
     {
       "source": "珠海",
@@ -1640,11 +1614,11 @@
       "lon": 113.3064,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 6.8,
-      "wind_kt": 3.67,
-      "wind_dir": 342,
-      "wind_deg": 342.0
+      "temp": 12.6,
+      "wind_speed": 7.9,
+      "wind_kt": 4.27,
+      "wind_dir": 267,
+      "wind_deg": 267.0
     },
     {
       "source": "珠海",
@@ -1653,11 +1627,24 @@
       "lon": 113.1144,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 22.0,
-      "wind_kt": 11.88,
-      "wind_dir": 3,
-      "wind_deg": 3.0
+      "temp": 12.6,
+      "wind_speed": 14.0,
+      "wind_kt": 7.56,
+      "wind_dir": 7,
+      "wind_deg": 7.0
+    },
+    {
+      "source": "珠海",
+      "name": "斗门区乾务镇乾务中心小学气象观测站",
+      "lat": 22.1631,
+      "lon": 113.2281,
+      "is_bridge": false,
+      "type": "station",
+      "temp": 12.5,
+      "wind_speed": 11.5,
+      "wind_kt": 6.21,
+      "wind_dir": 12,
+      "wind_deg": 12.0
     },
     {
       "source": "珠海",
@@ -1666,11 +1653,11 @@
       "lon": 113.1581,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 18.4,
-      "wind_kt": 9.94,
-      "wind_dir": 15,
-      "wind_deg": 15.0
+      "temp": 12.7,
+      "wind_speed": 14.0,
+      "wind_kt": 7.56,
+      "wind_dir": 23,
+      "wind_deg": 23.0
     },
     {
       "source": "珠海",
@@ -1679,11 +1666,11 @@
       "lon": 113.3717,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
-      "wind_speed": 13.0,
-      "wind_kt": 7.02,
-      "wind_dir": 332,
-      "wind_deg": 332.0
+      "temp": 12.3,
+      "wind_speed": 13.7,
+      "wind_kt": 7.4,
+      "wind_dir": 342,
+      "wind_deg": 342.0
     },
     {
       "source": "珠海",
@@ -1692,9 +1679,9 @@
       "lon": 113.5883,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
-      "wind_speed": 17.6,
-      "wind_kt": 9.5,
+      "temp": 12.3,
+      "wind_speed": 18.0,
+      "wind_kt": 9.72,
       "wind_dir": 334,
       "wind_deg": 334.0
     },
@@ -1705,11 +1692,11 @@
       "lon": 113.0806,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
+      "temp": 12.9,
       "wind_speed": 0.0,
       "wind_kt": 0.0,
-      "wind_dir": 0,
-      "wind_deg": 0.0
+      "wind_dir": 13,
+      "wind_deg": 13.0
     },
     {
       "source": "珠海",
@@ -1719,10 +1706,10 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 24.1,
-      "wind_kt": 13.01,
-      "wind_dir": 357,
-      "wind_deg": 357.0
+      "wind_speed": 18.7,
+      "wind_kt": 10.1,
+      "wind_dir": 2,
+      "wind_deg": 2.0
     },
     {
       "source": "珠海",
@@ -1731,11 +1718,11 @@
       "lon": 113.5803,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 26.3,
-      "wind_kt": 14.2,
-      "wind_dir": 3,
-      "wind_deg": 3.0
+      "temp": 12.1,
+      "wind_speed": 29.9,
+      "wind_kt": 16.14,
+      "wind_dir": 2,
+      "wind_deg": 2.0
     },
     {
       "source": "珠海",
@@ -1744,11 +1731,11 @@
       "lon": 113.2706,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
-      "wind_speed": 38.9,
-      "wind_kt": 21.0,
-      "wind_dir": 341,
-      "wind_deg": 341.0
+      "temp": 12.3,
+      "wind_speed": 33.5,
+      "wind_kt": 18.09,
+      "wind_dir": 345,
+      "wind_deg": 345.0
     },
     {
       "source": "珠海",
@@ -1757,11 +1744,11 @@
       "lon": 113.2478,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
-      "wind_speed": 44.6,
-      "wind_kt": 24.08,
-      "wind_dir": 9,
-      "wind_deg": 9.0
+      "temp": 12.3,
+      "wind_speed": 31.0,
+      "wind_kt": 16.74,
+      "wind_dir": 7,
+      "wind_deg": 7.0
     },
     {
       "source": "珠海",
@@ -1770,11 +1757,11 @@
       "lon": 113.6353,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 22.0,
-      "wind_kt": 11.88,
-      "wind_dir": 13,
-      "wind_deg": 13.0
+      "temp": 12.2,
+      "wind_speed": 20.5,
+      "wind_kt": 11.07,
+      "wind_dir": 3,
+      "wind_deg": 3.0
     },
     {
       "source": "珠海",
@@ -1783,11 +1770,11 @@
       "lon": 114.2856,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.4,
-      "wind_speed": 48.2,
-      "wind_kt": 26.03,
-      "wind_dir": 3,
-      "wind_deg": 3.0
+      "temp": 10.7,
+      "wind_speed": 46.4,
+      "wind_kt": 25.05,
+      "wind_dir": 358,
+      "wind_deg": 358.0
     },
     {
       "source": "珠海",
@@ -1796,24 +1783,11 @@
       "lon": 113.3731,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 15.1,
-      "wind_kt": 8.15,
-      "wind_dir": 355,
-      "wind_deg": 355.0
-    },
-    {
-      "source": "珠海",
-      "name": "香洲区翠香街道香山学校气象观测站",
-      "lat": 22.2856,
-      "lon": 113.5492,
-      "is_bridge": false,
-      "type": "station",
-      "temp": 11.1,
-      "wind_speed": 11.5,
-      "wind_kt": 6.21,
-      "wind_dir": 81,
-      "wind_deg": 81.0
+      "temp": 13.0,
+      "wind_speed": 13.0,
+      "wind_kt": 7.02,
+      "wind_dir": 357,
+      "wind_deg": 357.0
     },
     {
       "source": "珠海",
@@ -1822,11 +1796,11 @@
       "lon": 113.4942,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 19.1,
-      "wind_kt": 10.31,
-      "wind_dir": 19,
-      "wind_deg": 19.0
+      "temp": 11.9,
+      "wind_speed": 18.7,
+      "wind_kt": 10.1,
+      "wind_dir": 23,
+      "wind_deg": 23.0
     },
     {
       "source": "珠海",
@@ -1835,11 +1809,11 @@
       "lon": 113.6161,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.9,
-      "wind_speed": 10.1,
-      "wind_kt": 5.45,
-      "wind_dir": 35,
-      "wind_deg": 35.0
+      "temp": 12.9,
+      "wind_speed": 7.6,
+      "wind_kt": 4.1,
+      "wind_dir": 32,
+      "wind_deg": 32.0
     },
     {
       "source": "珠海",
@@ -1848,24 +1822,11 @@
       "lon": 113.56,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 16.2,
-      "wind_kt": 8.75,
-      "wind_dir": 15,
-      "wind_deg": 15.0
-    },
-    {
-      "source": "珠海",
-      "name": "斗门区白蕉镇珠海大桥西气象观测站",
-      "lat": 22.1919,
-      "lon": 113.4033,
-      "is_bridge": false,
-      "type": "station",
-      "temp": 11.4,
-      "wind_speed": 40.0,
-      "wind_kt": 21.6,
-      "wind_dir": 7,
-      "wind_deg": 7.0
+      "temp": 12.2,
+      "wind_speed": 13.0,
+      "wind_kt": 7.02,
+      "wind_dir": 29,
+      "wind_deg": 29.0
     },
     {
       "source": "珠海",
@@ -1874,11 +1835,11 @@
       "lon": 113.72335,
       "is_bridge": false,
       "type": "station",
-      "temp": 12.6,
-      "wind_speed": 54.4,
-      "wind_kt": 29.37,
-      "wind_dir": 15,
-      "wind_deg": 15.0
+      "temp": 13.1,
+      "wind_speed": 48.6,
+      "wind_kt": 26.24,
+      "wind_dir": 19,
+      "wind_deg": 19.0
     },
     {
       "source": "珠海",
@@ -1887,11 +1848,11 @@
       "lon": 113.8186,
       "is_bridge": false,
       "type": "station",
-      "temp": 12.6,
-      "wind_speed": 41.4,
-      "wind_kt": 22.35,
-      "wind_dir": 356,
-      "wind_deg": 356.0
+      "temp": 12.9,
+      "wind_speed": 33.1,
+      "wind_kt": 17.87,
+      "wind_dir": 9,
+      "wind_deg": 9.0
     },
     {
       "source": "珠海",
@@ -1900,11 +1861,11 @@
       "lon": 113.1772,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.2,
-      "wind_speed": 36.4,
-      "wind_kt": 19.65,
-      "wind_dir": 337,
-      "wind_deg": 337.0
+      "temp": 11.2,
+      "wind_speed": 27.4,
+      "wind_kt": 14.79,
+      "wind_dir": 343,
+      "wind_deg": 343.0
     },
     {
       "source": "珠海",
@@ -1913,11 +1874,11 @@
       "lon": 113.2706,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.7,
-      "wind_speed": 41.4,
-      "wind_kt": 22.35,
-      "wind_dir": 351,
-      "wind_deg": 351.0
+      "temp": 11.5,
+      "wind_speed": 36.0,
+      "wind_kt": 19.44,
+      "wind_dir": 352,
+      "wind_deg": 352.0
     },
     {
       "source": "珠海",
@@ -1926,11 +1887,11 @@
       "lon": 113.5633,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 7.9,
-      "wind_kt": 4.27,
-      "wind_dir": 305,
-      "wind_deg": 305.0
+      "temp": 12.4,
+      "wind_speed": 7.2,
+      "wind_kt": 3.89,
+      "wind_dir": 35,
+      "wind_deg": 35.0
     },
     {
       "source": "珠海",
@@ -1939,11 +1900,11 @@
       "lon": 113.4214,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 44.6,
-      "wind_kt": 24.08,
-      "wind_dir": 1,
-      "wind_deg": 1.0
+      "temp": 12.0,
+      "wind_speed": 30.6,
+      "wind_kt": 16.52,
+      "wind_dir": 9,
+      "wind_deg": 9.0
     },
     {
       "source": "珠海",
@@ -1952,11 +1913,11 @@
       "lon": 113.4933,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 16.9,
-      "wind_kt": 9.13,
-      "wind_dir": 27,
-      "wind_deg": 27.0
+      "temp": 12.3,
+      "wind_speed": 17.6,
+      "wind_kt": 9.5,
+      "wind_dir": 35,
+      "wind_deg": 35.0
     },
     {
       "source": "珠海",
@@ -1965,11 +1926,11 @@
       "lon": 113.2328,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 14.8,
-      "wind_kt": 7.99,
-      "wind_dir": 319,
-      "wind_deg": 319.0
+      "temp": 12.0,
+      "wind_speed": 15.1,
+      "wind_kt": 8.15,
+      "wind_dir": 10,
+      "wind_deg": 10.0
     },
     {
       "source": "香港",
@@ -1978,9 +1939,9 @@
       "lon": 113.922,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 28.0,
-      "wind_kt": 15.12,
+      "temp": 12.4,
+      "wind_speed": 27.0,
+      "wind_kt": 14.58,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -1991,9 +1952,9 @@
       "lon": 114.0267,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 42.0,
-      "wind_kt": 22.68,
+      "temp": 11.8,
+      "wind_speed": 34.0,
+      "wind_kt": 18.36,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2004,7 +1965,7 @@
       "lon": 114.2998,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.3,
+      "temp": 11.0,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2017,7 +1978,7 @@
       "lon": 114.1836,
       "is_bridge": false,
       "type": "station",
-      "temp": 12.3,
+      "temp": 12.8,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2030,11 +1991,11 @@
       "lon": 114.1743,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 5.0,
-      "wind_kt": 2.7,
-      "wind_dir": "Northwest",
-      "wind_deg": 315.0
+      "temp": 12.3,
+      "wind_speed": 8.0,
+      "wind_kt": 4.32,
+      "wind_dir": "Variable",
+      "wind_deg": null
     },
     {
       "source": "香港",
@@ -2043,11 +2004,11 @@
       "lon": 114.162,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 14.0,
-      "wind_kt": 7.56,
-      "wind_dir": "North",
-      "wind_deg": 0.0
+      "temp": 12.3,
+      "wind_speed": 16.0,
+      "wind_kt": 8.64,
+      "wind_dir": "Northeast",
+      "wind_deg": 45.0
     },
     {
       "source": "香港",
@@ -2056,11 +2017,11 @@
       "lon": 114.2172,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.9,
-      "wind_speed": 15.0,
-      "wind_kt": 8.1,
-      "wind_dir": "Northwest",
-      "wind_deg": 315.0
+      "temp": 12.6,
+      "wind_speed": 12.0,
+      "wind_kt": 6.48,
+      "wind_dir": "North",
+      "wind_deg": 0.0
     },
     {
       "source": "香港",
@@ -2069,7 +2030,7 @@
       "lon": 114.3125,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.7,
+      "temp": 11.3,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2082,7 +2043,7 @@
       "lon": 114.1728,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.0,
+      "temp": 11.7,
       "wind_speed": 16.0,
       "wind_kt": 8.64,
       "wind_dir": "Northeast",
@@ -2095,7 +2056,7 @@
       "lon": 114.1847,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.7,
+      "temp": 11.3,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2108,7 +2069,7 @@
       "lon": 114.2247,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.6,
+      "temp": 11.3,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2121,11 +2082,11 @@
       "lon": 113.9836,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
-      "wind_speed": 22.0,
-      "wind_kt": 11.88,
-      "wind_dir": "Northeast",
-      "wind_deg": 45.0
+      "temp": 11.9,
+      "wind_speed": 28.0,
+      "wind_kt": 15.12,
+      "wind_dir": "North",
+      "wind_deg": 0.0
     },
     {
       "source": "香港",
@@ -2134,9 +2095,9 @@
       "lon": 113.9128,
       "is_bridge": false,
       "type": "station",
-      "temp": 5.5,
-      "wind_speed": 18.0,
-      "wind_kt": 9.72,
+      "temp": 6.3,
+      "wind_speed": 22.0,
+      "wind_kt": 11.88,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2147,7 +2108,7 @@
       "lon": 114.3231,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.4,
+      "temp": 11.3,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2160,9 +2121,9 @@
       "lon": 114.0433,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
-      "wind_speed": 36.0,
-      "wind_kt": 19.44,
+      "temp": 12.4,
+      "wind_speed": 25.0,
+      "wind_kt": 13.5,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2173,9 +2134,9 @@
       "lon": 114.2744,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 36.0,
-      "wind_kt": 19.44,
+      "temp": 11.8,
+      "wind_speed": 34.0,
+      "wind_kt": 18.36,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2186,7 +2147,7 @@
       "lon": 114.21,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
+      "temp": 12.0,
       "wind_speed": 15.0,
       "wind_kt": 8.1,
       "wind_dir": "North",
@@ -2199,7 +2160,7 @@
       "lon": 114.1369,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.9,
+      "temp": 12.0,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2212,7 +2173,7 @@
       "lon": 114.2361,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.5,
+      "temp": 11.7,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2225,9 +2186,9 @@
       "lon": 114.0847,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
-      "wind_speed": 23.0,
-      "wind_kt": 12.42,
+      "temp": 12.4,
+      "wind_speed": 19.0,
+      "wind_kt": 10.26,
       "wind_dir": "Northeast",
       "wind_deg": 45.0
     },
@@ -2238,7 +2199,7 @@
       "lon": 114.1111,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
+      "temp": 12.1,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2251,7 +2212,7 @@
       "lon": 114.2186,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.7,
+      "temp": 12.0,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2264,11 +2225,11 @@
       "lon": 114.1567,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.6,
-      "wind_speed": 25.0,
-      "wind_kt": 13.5,
-      "wind_dir": "Northeast",
-      "wind_deg": 45.0
+      "temp": 11.8,
+      "wind_speed": 12.0,
+      "wind_kt": 6.48,
+      "wind_dir": "North",
+      "wind_deg": 0.0
     },
     {
       "source": "香港",
@@ -2277,7 +2238,7 @@
       "lon": 114.1174,
       "is_bridge": false,
       "type": "station",
-      "temp": 10.7,
+      "temp": 12.3,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2290,9 +2251,9 @@
       "lon": 114.2375,
       "is_bridge": false,
       "type": "station",
-      "temp": 9.8,
-      "wind_speed": 19.0,
-      "wind_kt": 10.26,
+      "temp": 10.8,
+      "wind_speed": 21.0,
+      "wind_kt": 11.34,
       "wind_dir": "Northeast",
       "wind_deg": 45.0
     },
@@ -2303,7 +2264,7 @@
       "lon": 114.1244,
       "is_bridge": false,
       "type": "station",
-      "temp": 1.3,
+      "temp": 2.5,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2316,7 +2277,7 @@
       "lon": 114.1772,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
+      "temp": 11.8,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2329,7 +2290,7 @@
       "lon": 114.2178,
       "is_bridge": false,
       "type": "station",
-      "temp": 6.0,
+      "temp": 6.6,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2342,7 +2303,7 @@
       "lon": 114.155,
       "is_bridge": false,
       "type": "station",
-      "temp": 7.8,
+      "temp": 8.5,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2355,11 +2316,11 @@
       "lon": 114.2556,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 11.0,
-      "wind_kt": 5.94,
-      "wind_dir": "Variable",
-      "wind_deg": null
+      "temp": 11.7,
+      "wind_speed": 13.0,
+      "wind_kt": 7.02,
+      "wind_dir": "East",
+      "wind_deg": 90.0
     },
     {
       "source": "香港",
@@ -2368,9 +2329,9 @@
       "lon": 114.11,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.9,
-      "wind_speed": 13.0,
-      "wind_kt": 7.02,
+      "temp": 12.7,
+      "wind_speed": 16.0,
+      "wind_kt": 8.64,
       "wind_dir": "Northwest",
       "wind_deg": 315.0
     },
@@ -2381,7 +2342,7 @@
       "lon": 114.1078,
       "is_bridge": false,
       "type": "station",
-      "temp": 9.5,
+      "temp": 10.3,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2394,7 +2355,7 @@
       "lon": 114.1267,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.2,
+      "temp": 11.7,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2407,11 +2368,11 @@
       "lon": 113.9642,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.3,
-      "wind_speed": 12.0,
-      "wind_kt": 6.48,
-      "wind_dir": "Northeast",
-      "wind_deg": 45.0
+      "temp": 12.0,
+      "wind_speed": 9.0,
+      "wind_kt": 4.86,
+      "wind_dir": "North",
+      "wind_deg": 0.0
     },
     {
       "source": "香港",
@@ -2420,7 +2381,7 @@
       "lon": 114.3033,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.6,
+      "temp": 11.8,
       "wind_speed": 51.0,
       "wind_kt": 27.54,
       "wind_dir": "North",
@@ -2433,9 +2394,9 @@
       "lon": 114.0089,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.1,
-      "wind_speed": 6.0,
-      "wind_kt": 3.24,
+      "temp": 12.5,
+      "wind_speed": 3.0,
+      "wind_kt": 1.62,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2446,9 +2407,9 @@
       "lon": 114.1736,
       "is_bridge": false,
       "type": "station",
-      "temp": 12.2,
-      "wind_speed": 12.0,
-      "wind_kt": 6.48,
+      "temp": 12.8,
+      "wind_speed": 10.0,
+      "wind_kt": 5.4,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2459,7 +2420,7 @@
       "lon": 114.2053,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
+      "temp": 11.9,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2472,7 +2433,7 @@
       "lon": 114.0183,
       "is_bridge": false,
       "type": "station",
-      "temp": 11.4,
+      "temp": 12.5,
       "wind_speed": null,
       "wind_kt": null,
       "wind_dir": null,
@@ -2486,8 +2447,8 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 28.0,
-      "wind_kt": 15.12,
+      "wind_speed": 29.0,
+      "wind_kt": 15.66,
       "wind_dir": "Northeast",
       "wind_deg": 45.0
     },
@@ -2499,10 +2460,23 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 48.0,
-      "wind_kt": 25.92,
-      "wind_dir": "Northeast",
-      "wind_deg": 45.0
+      "wind_speed": 40.0,
+      "wind_kt": 21.6,
+      "wind_dir": "North",
+      "wind_deg": 0.0
+    },
+    {
+      "source": "香港",
+      "name": "Lamma Island",
+      "lat": 22.2261,
+      "lon": 114.1086,
+      "is_bridge": false,
+      "type": "station",
+      "temp": null,
+      "wind_speed": 15.0,
+      "wind_kt": 8.1,
+      "wind_dir": "North",
+      "wind_deg": 0.0
     },
     {
       "source": "香港",
@@ -2512,8 +2486,8 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 30.0,
-      "wind_kt": 16.2,
+      "wind_speed": 33.0,
+      "wind_kt": 17.82,
       "wind_dir": "Northeast",
       "wind_deg": 45.0
     },
@@ -2525,8 +2499,8 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 40.0,
-      "wind_kt": 21.6,
+      "wind_speed": 36.0,
+      "wind_kt": 19.44,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2538,8 +2512,8 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 6.0,
-      "wind_kt": 3.24,
+      "wind_speed": 4.0,
+      "wind_kt": 2.16,
       "wind_dir": "Northwest",
       "wind_deg": 315.0
     },
@@ -2551,8 +2525,8 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 15.0,
-      "wind_kt": 8.1,
+      "wind_speed": 22.0,
+      "wind_kt": 11.88,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2564,8 +2538,8 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 27.0,
-      "wind_kt": 14.58,
+      "wind_speed": 23.0,
+      "wind_kt": 12.42,
       "wind_dir": "North",
       "wind_deg": 0.0
     },
@@ -2577,8 +2551,8 @@
       "is_bridge": false,
       "type": "station",
       "temp": null,
-      "wind_speed": 55.0,
-      "wind_kt": 29.7,
+      "wind_speed": 40.0,
+      "wind_kt": 21.6,
       "wind_dir": "North",
       "wind_deg": 0.0
     }
